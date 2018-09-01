@@ -13,4 +13,7 @@ HTTP全称是Hyper Text Transfer Potocol中文名超文本传输协议，目前�
 HTTPS全称是Hyper Text Transfer Potocol over Secure Socket Layers是以安全为目标的HTTP通道，及HTTP+SSL
 ### 1.4HTTP请求过程
 请求响应模型
+## 2.网页基础
+## 3.爬虫的基本原理
+爬虫就是获取网页并提取和保存信息的自动化程序
 
