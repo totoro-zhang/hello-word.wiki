@@ -16,4 +16,11 @@ HTTPS全称是Hyper Text Transfer Potocol over Secure Socket Layers是以安全�
 ## 2.网页基础
 ## 3.爬虫的基本原理
 爬虫就是获取网页并提取和保存信息的自动化程序
+### 3.1抓取网页
+抓取网页其实就是向server发个请求，获取其响应内容
+### 3.2提取信息
+a.正则表达
+b.根据网页节点属性、CSS选择器或者XPATH来提取信息的库，如：Beautiful Soup、pyquery、lxml
+### 3.3保存数据
+简单的是保存为TXT文本或JSON文本，也可以保存到数据库，或者是保存到远程服务器上
 
